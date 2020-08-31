@@ -1,3 +1,3 @@
-# See https://attnam.com/wiki/
+# See [the wiki](https://attnam.com/wiki/).
 
-# [Development roadmap](https://attnam.com/wiki/Development_plans)
+# See [development roadmap](https://attnam.com/wiki/Development_plans).
